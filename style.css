@@ -432,9 +432,9 @@ img, video {
 
 .profile-avatar-wrap {
   position: relative;
-  width: 104px;
-  height: 104px;
-  margin-bottom: 1.25rem;
+  width: 180px;
+  height: 180px;
+  margin-bottom: 1.5rem;
 }
 
 .profile-avatar {
@@ -443,23 +443,11 @@ img, video {
   border-radius: var(--radius-lg);
   object-fit: cover;
   border: 2px solid var(--border-focus);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
 }
 
 .avatar-badge {
-  position: absolute;
-  bottom: -6px;
-  right: -6px;
-  background: var(--accent-flutter);
-  color: #ffffff;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.95rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  display: none;
 }
 
 .dev-name {
